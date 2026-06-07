@@ -53,6 +53,7 @@ function preload() {
   img.trench = loadImage("assets/images/trench.jpg");
   img.shipwreck_interior = loadImage("assets/images/shipwreck_interior.jpg");
   img.ocean_floor = loadImage("assets/images/ocean_floor.jpg");
+  bgm.underwater = loadSound("assets/sounds/underwater.mp3");
 }
 
 // ============================================================
@@ -62,6 +63,7 @@ function preload() {
 function setup() {
   createCanvas(1600, 800);
   textFont("Georgia");
+  bgm.underwater.loop();
 }
 
 // ============================================================

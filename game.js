@@ -32,14 +32,9 @@ const SCENE_END_6 = "end6"; // Lost in the Ship     (3c -> search the wreck)
 const SCENE_END_7 = "end7"; // Found the Floor      (3d -> kick down)
 const SCENE_END_8 = "end8"; // Wrong Way — Surface  (3d -> follow bubbles)
 
-// ------------------------------------------------------------
-// GAME STATE
-// currentScene tracks which screen is active.
-// img holds all preloaded images, populated in sketch.js.
-// ------------------------------------------------------------
 let currentScene = SCENE_OPENING;
 let img = {};
-
+let bgm = {};
 // ------------------------------------------------------------
 // goTo(scene)
 // Navigates to a new scene by updating currentScene.

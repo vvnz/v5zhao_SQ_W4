@@ -13,22 +13,27 @@ function drawEnd7() {
   textAlign(LEFT, TOP);
   textStyle(BOLD);
   textSize(72);
-  text("Found the Floor", BTN1_X - BTN_W / 2, 360);
+  text("Found the Floor", BTN1_X - BTN_W / 2, 260);
   pop();
 
   drawNarration([
     "You kick hard. The kelp thins. The water stills.",
     "Sand. Rock. Silence.",
-    "Your gut was right. It usually is, when you listen."
+    "Your gut was right. It usually is, when you listen.",
   ]);
 
-  drawButton(width / 2, BTN_Y, BTN_W, BTN_H,
+  drawButton(
+    width / 2,
+    BTN_Y,
+    BTN_W,
+    BTN_H,
     "Try Again",
-    isMouseOver(width / 2, BTN_Y, BTN_W, BTN_H));
+    isMouseOver(width / 2, BTN_Y, BTN_W, BTN_H),
+  );
 
   drawQuote([
     '"The body knows things the mind is still',
-    'busy arguing about.',
-    'Congratulations on listening."'
+    "busy arguing about.",
+    'Congratulations on listening."',
   ]);
 }
