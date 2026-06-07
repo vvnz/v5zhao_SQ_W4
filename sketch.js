@@ -97,6 +97,12 @@ function draw() {
 // Delegates to the correct scene click handler.
 // ============================================================
 function mousePressed() {
+  getAudioContext().resume();
+
+  if (bgm.underwater && !bgm.underwater.isPlaying()) {
+    bgm.underwater.loop();
+  }
+
   if (currentScene === SCENE_OPENING) handleClickOpening();
   else if (currentScene === SCENE_2A) handleClick2A();
   else if (currentScene === SCENE_2B) handleClick2B();
